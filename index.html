@@ -1,21 +1,23 @@
 <!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8">
-<title>VANTOR STRIKE – Core FPS</title>
+<title>VANTOR STRIKE</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="stylesheet" href="style.css"></head><body>
 <div id="hud">
 <div id="cross"><i style="left:-1px;top:-14px;width:2px;height:8px" class="c"></i><i style="left:-1px;top:6px;width:2px;height:8px" class="c"></i><i style="left:-14px;top:-1px;width:8px;height:2px" class="c"></i><i style="left:6px;top:-1px;width:8px;height:2px" class="c"></i></div>
-<div id="hit"></div>
-<div id="stat" class="p">킬 <b id="k">0</b> · 명중률 <b id="acc">0%</b></div>
+<div id="hit"></div><div id="dmgfx"></div>
+<div id="score" class="p"></div>
+<div id="stat" class="p">킬 <b id="k">0</b> · 데스 <b id="d">0</b> · 명중률 <b id="acc">0%</b></div>
+<div id="feed"></div>
 <div id="wep" class="p"></div>
 <div id="ammo" class="p"></div>
 <div id="hp" class="p"><div id="hpb" style="width:100%"></div></div>
+<div id="obj"></div>
 <div id="msg"></div>
+<div id="board" class="p"></div>
 </div>
-<div id="ov"><div><h1>VANTOR STRIKE</h1><p>CORE FPS PROTOTYPE · 무기 25종</p>
-<p>WASD 이동 · Shift 달리기 · C/Ctrl 앉기 · Space 점프</p>
-<p>좌클릭 발사 · 우클릭 조준 · R 재장전</p>
-<p>휠 또는 Q/E 무기 변경 · 1~8 무기 종류 선택</p>
-<span class="b">클릭해서 시작</span></div></div>
+<div id="scr"></div>
+<div id="ov"><div class="card"><h2>일시정지</h2><p>클릭해서 계속하기</p><button onclick="resume()">계속하기</button> <button class="g" onclick="leave()">나가기</button></div></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-<script src="game.js"></script></body></html>
+<script src="shoot.js"></script>
+</body></html>
